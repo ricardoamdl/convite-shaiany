@@ -1,0 +1,32 @@
+/* ========================================
+   VARIÁVEIS GLOBAIS
+   Projeto: Convite Shaiany - 18 anos
+======================================== */
+
+:root {
+    /* Paleta de cores */
+    --rosa-pink: #F50087;
+    --rosa-bebe: #FFB6D9;
+    --branco: #FFFFFF;
+    --roxo: #8737B8;
+
+    /* Cores de apoio */
+    --texto-principal: #8737B8;
+    --texto-destaque: #F50087;
+
+    /* Tipografia */
+    --fonte-pixel: 'Pixelify Sans', sans-serif;
+
+    /* Fundos */
+    --fundo-principal: var(--rosa-bebe);
+
+    /* Organização */
+    --largura-maxima: 1200px;
+    --espacamento-padrao: 16px;
+
+    /* Bordas */
+    --borda-arredondada: 16px;
+
+    /* Transições */
+    --transicao-padrao: 0.3s ease;
+}

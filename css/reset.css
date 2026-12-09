@@ -1,0 +1,124 @@
+
+/* ========================================
+   RESET CSS
+   Projeto: Convite Shaiany - 18 anos
+======================================== */
+
+/* 1. Padronização geral */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Comportamento do documento */
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 3. Elementos de texto */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font: inherit;
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
+/* 4. Listas */
+ul,
+ol {
+    list-style: none;
+}
+
+/* 5. Links */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* 6. Imagens e mídias */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+/* 7. Formulários e botões */
+button,
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* 8. Tabelas */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* 9. Elementos interativos */
+button,
+a,
+input,
+textarea,
+select {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* 10. Foco para navegação por teclado */
+:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+
+/* 11. Acessibilidade: respeita a preferência
+   de redução de movimento do dispositivo */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
