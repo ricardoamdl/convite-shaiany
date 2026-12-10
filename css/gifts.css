@@ -1,0 +1,286 @@
+
+/* ========================================
+   SUGESTÃO DE PRESENTES
+   Projeto: Convite Shaiany - 18 anos
+======================================== */
+
+
+/* ========================================
+   1. ESTRUTURA DA SEÇÃO
+======================================== */
+
+.gifts {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 35px 20px 50px;
+
+    background-color: var(--rosa-bebe);
+
+    background-image:
+        radial-gradient(
+            circle,
+            rgba(255, 255, 255, 0.55) 1px,
+            transparent 1.5px
+        ),
+        url("../assets/imagens/textura-papel.png");
+
+    background-size:
+        47px 47px,
+        cover;
+
+    background-position:
+        0 0,
+        center;
+
+    background-repeat:
+        repeat,
+        no-repeat;
+}
+
+
+/* Esconde a seção até ser aberta */
+
+.gifts[hidden] {
+    display: none;
+}
+
+
+/* ========================================
+   2. CABEÇALHO
+======================================== */
+
+.gifts__cabecalho {
+    width: 100%;
+    max-width: 750px;
+
+    margin-bottom: 35px;
+
+    text-align: center;
+}
+
+.gifts__mensagem {
+    color: var(--roxo);
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(1.1rem, 3.5vw, 1.5rem);
+
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.gifts__titulo {
+    margin-top: 18px;
+
+    color: var(--rosa-pink);
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+
+    font-weight: 700;
+}
+
+
+/* ========================================
+   3. BOTÃO VOLTAR
+======================================== */
+
+.gifts__voltar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 25px;
+    padding: 10px 18px;
+
+    color: var(--roxo);
+    background-color: var(--branco);
+
+    border: 2px solid var(--rosa-pink);
+    border-radius: 30px;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.gifts__voltar:hover {
+    transform: translateY(-3px);
+    background-color: #ffe5f1;
+}
+
+
+/* ========================================
+   4. GRADE DOS CARTÕES
+======================================== */
+
+.gifts__lista {
+    width: 100%;
+    max-width: 850px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+
+    align-items: stretch;
+}
+
+
+/* ========================================
+   5. CARTÕES DE PRESENTE
+======================================== */
+
+.gifts__card {
+    min-width: 0;
+    min-height: 170px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 13px;
+
+    padding: 22px 14px;
+
+    background: rgba(255, 255, 255, 0.55);
+
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 18px;
+
+    box-shadow:
+        0 5px 14px rgba(80, 20, 60, 0.10);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Ícones */
+
+.gifts__icone {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--rosa-pink);
+}
+
+.gifts__icone svg {
+    width: 100%;
+    height: 100%;
+
+    fill: none;
+    stroke: currentColor;
+
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* Nome do presente */
+
+.gifts__nome {
+    color: var(--roxo);
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1rem;
+
+    font-weight: 700;
+    text-align: center;
+}
+
+
+/* Tamanho ou numeração */
+
+.gifts__tamanho {
+    color: var(--rosa-pink);
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.5rem;
+
+    font-weight: 700;
+}
+
+
+/* ========================================
+   6. EFEITO DOS CARTÕES
+======================================== */
+
+.gifts__card:hover {
+    transform: translateY(-6px);
+
+    box-shadow:
+        0 10px 20px rgba(80, 20, 60, 0.16);
+}
+
+
+/* ========================================
+   7. RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .gifts {
+        padding: 25px 14px 40px;
+    }
+
+    .gifts__cabecalho {
+        margin-bottom: 25px;
+    }
+
+    .gifts__lista {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .gifts__card {
+        min-height: 145px;
+        padding: 16px 10px;
+    }
+
+    .gifts__icone {
+        width: 40px;
+        height: 40px;
+    }
+
+    .gifts__nome {
+        font-size: 0.9rem;
+    }
+
+    .gifts__tamanho {
+        font-size: 1.3rem;
+    }
+
+}
+
+
+/* ========================================
+   8. ACESSIBILIDADE
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gifts__card,
+    .gifts__voltar {
+        transition: none;
+    }
+
+}

@@ -4,10 +4,12 @@
    Projeto: Convite Shaiany - 18 anos
 ======================================== */
 
-/* Fonte externa */
-@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&display=swap');
+/* Fonte externa: Fredoka */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap');
+
 
 /* Configurações gerais */
+
 html {
     scroll-behavior: smooth;
 }
@@ -16,7 +18,7 @@ body {
     min-height: 100vh;
     min-height: 100dvh;
 
-    font-family: var(--fonte-pixel);
+    font-family: 'Fredoka', sans-serif;
     color: var(--texto-principal);
 
     background-color: var(--rosa-bebe);
@@ -45,7 +47,9 @@ body {
         fixed;
 }
 
+
 /* Área principal */
+
 main {
     width: 100%;
     max-width: var(--largura-maxima);
@@ -53,7 +57,9 @@ main {
     padding: var(--espacamento-padrao);
 }
 
+
 /* Títulos */
+
 h1,
 h2,
 h3,
@@ -64,32 +70,44 @@ h6 {
     line-height: 1.2;
 }
 
+
 /* Textos */
+
 p {
     color: var(--texto-principal);
 }
 
+
 /* Links */
+
 a {
     color: var(--rosa-pink);
     transition: var(--transicao-padrao);
 }
 
+
 /* Imagens */
+
 img {
     max-width: 100%;
     height: auto;
 }
 
+
 /* Botões */
+
 button {
-    font-family: var(--fonte-pixel);
+    font-family: 'Fredoka', sans-serif;
     transition: var(--transicao-padrao);
 }
 
+
 /* Ajustes para telas maiores */
+
 @media (min-width: 768px) {
+
     main {
         padding: 24px;
     }
+
 }

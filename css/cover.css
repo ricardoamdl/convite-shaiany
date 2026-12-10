@@ -1,0 +1,486 @@
+
+/* ========================================
+   CAPA DO CONVITE
+   Projeto: Convite Shaiany - 18 anos
+======================================== */
+
+
+/* ========================================
+   1. ÁREA EXTERNA DA CAPA
+======================================== */
+
+.capa {
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px;
+}
+
+
+/* ========================================
+   2. FOLHA VERTICAL DO CONVITE
+======================================== */
+
+.capa__papel {
+    position: relative;
+    isolation: isolate;
+
+    width: min(100%, 520px);
+    height: min(850px, calc(100dvh - 24px));
+
+    aspect-ratio: 3 / 5;
+    padding: 20px;
+
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: var(--rosa-bebe);
+    background-image: url("../assets/imagens/textura-papel.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 5px solid var(--branco);
+    border-radius: 8px;
+
+    box-shadow:
+        0 8px 25px rgba(80, 20, 60, 0.18),
+        0 0 0 2px rgba(245, 0, 135, 0.25);
+}
+
+
+/* ========================================
+   3. FRASE DE ABERTURA
+======================================== */
+
+.capa__cabecalho {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    text-align: center;
+
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   4. NOME SHAIANY
+   COLAGEM DE REVISTA FÍSICA
+======================================== */
+
+.capa__nome {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.capa__nome h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: clamp(3px, 1vw, 7px);
+
+    font-size: clamp(1.8rem, 6vw, 3.2rem);
+    line-height: 1;
+}
+
+
+/* Papel individual de cada letra */
+
+.letra-recorte {
+    position: relative;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 0.75em;
+    padding: 0.08em 0.07em;
+
+    font-weight: 900;
+
+    border: 1px solid rgba(70, 35, 45, 0.18);
+
+    background-image:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.25),
+            rgba(80, 30, 50, 0.08)
+        ),
+        url("../assets/imagens/textura-papel.png");
+
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: multiply;
+
+    box-shadow:
+        1px 2px 2px rgba(50, 20, 35, 0.16),
+        2px 4px 5px rgba(50, 20, 35, 0.12);
+
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.08);
+}
+
+
+/* Recortes das letras */
+
+.letra-1 {
+    background-color: var(--rosa-pink);
+    color: var(--branco);
+    font-family: Georgia, serif;
+    transform: rotate(-8deg);
+
+    clip-path: polygon(3% 2%, 96% 0, 100% 95%, 5% 100%);
+}
+
+.letra-2 {
+    background-color: var(--branco);
+    color: var(--roxo);
+    font-family: "Times New Roman", serif;
+    transform: rotate(5deg);
+
+    clip-path: polygon(0 4%, 94% 0, 100% 97%, 4% 100%);
+}
+
+.letra-3 {
+    background-color: var(--roxo);
+    color: var(--branco);
+    font-family: Georgia, serif;
+    transform: rotate(-4deg);
+
+    clip-path: polygon(4% 0, 100% 3%, 96% 100%, 0 96%);
+}
+
+.letra-4 {
+    background-color: var(--rosa-bebe);
+    color: var(--rosa-pink);
+    font-family: "Trebuchet MS", sans-serif;
+    transform: rotate(7deg);
+
+    clip-path: polygon(0 2%, 97% 5%, 100% 100%, 3% 95%);
+}
+
+.letra-5 {
+    background-color: var(--branco);
+    color: var(--rosa-pink);
+    font-family: "Times New Roman", serif;
+    transform: rotate(-6deg);
+
+    clip-path: polygon(2% 0, 100% 4%, 97% 96%, 0 100%);
+}
+
+.letra-6 {
+    background-color: var(--rosa-pink);
+    color: var(--branco);
+    font-family: Georgia, serif;
+    transform: rotate(4deg);
+
+    clip-path: polygon(0 5%, 95% 0, 100% 98%, 4% 100%);
+}
+
+.letra-7 {
+    background-color: var(--roxo);
+    color: var(--rosa-bebe);
+    font-family: "Trebuchet MS", sans-serif;
+    transform: rotate(-5deg);
+
+    clip-path: polygon(5% 0, 100% 3%, 96% 100%, 0 95%);
+}
+
+
+/* ========================================
+   5. FOTOGRAFIA DA SHAIANY
+======================================== */
+
+.capa__foto {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    height: 40%;
+    max-height: 40%;
+
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 16px 0 0;
+}
+
+.capa__foto img {
+    width: auto;
+    height: 100%;
+
+    max-width: 100%;
+
+    object-fit: contain;
+}
+
+
+/* ========================================
+   6. DATA E HORÁRIO
+======================================== */
+
+.capa__evento {
+    position: relative;
+    z-index: 3;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    margin-top: 8px;
+
+    text-align: center;
+}
+
+.capa__evento p {
+    margin: 0;
+    padding: 0;
+
+    width: 100%;
+
+    text-align: center;
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   7. INSTRUÇÃO DOS ÍCONES
+======================================== */
+
+.capa__instrucao {
+    position: relative;
+    z-index: 3;
+
+    width: 100%;
+
+    margin-top: 8px;
+    margin-bottom: 12px;
+
+    font-size: clamp(0.65rem, 2.5vw, 0.8rem);
+
+    text-align: center;
+}
+
+
+/* ========================================
+   8. ELEMENTOS DECORATIVOS Y2K
+======================================== */
+
+.capa__decoracoes {
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+.capa__decoracoes img {
+    position: absolute;
+
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    filter: drop-shadow(2px 4px 3px rgba(50, 20, 50, 0.18));
+}
+
+
+/* Borboleta roxa */
+
+.adesivo--borboleta {
+    width: 17% !important;
+
+    top: 20%;
+    right: 5%;
+
+    transform: rotate(12deg);
+}
+
+
+/* Câmera digital */
+
+.adesivo--camera {
+    width: 18% !important;
+
+    left: 1%;
+    bottom: 30%;
+
+    transform: rotate(-10deg);
+}
+
+
+/* CD holográfico */
+
+.adesivo--cd {
+    width: 16% !important;
+
+    right: 2%;
+    bottom: 30%;
+
+    transform: rotate(12deg);
+}
+
+
+/* Celular flip */
+
+.adesivo--celular {
+    width: 16% !important;
+
+    top: 30%;
+    left: 3%;
+
+    transform: rotate(-12deg);
+}
+
+
+/* Coração brilhante */
+
+.adesivo--coracao-brilhante {
+    width: 10% !important;
+
+    top: 43%;
+    right: 5%;
+
+    transform: rotate(12deg);
+}
+
+
+/* Coração texturizado */
+
+.adesivo--coracao-texturizado {
+    width: 9% !important;
+
+    left: 26%;
+    top: 39%;
+
+    transform: rotate(-12deg);
+}
+
+
+/* Estrela prata */
+
+.adesivo--estrela-prata {
+    width: 7% !important;
+
+    top: 25%;
+    right: 25%;
+
+    transform: rotate(10deg);
+}
+
+
+/* Estrela rosa */
+
+.adesivo--estrela-rosa {
+    width: 8% !important;
+
+    right: 23%;
+    top: 46%;
+
+    transform: rotate(-12deg);
+}
+
+
+/* Estrela roxa */
+
+.adesivo--estrela-roxa {
+    width: 7% !important;
+
+    left: 25%;
+    top: 55%;
+
+    transform: rotate(8deg);
+}
+
+
+/* ========================================
+   9. MENU DE ÍCONES NA CAPA
+======================================== */
+
+.menu__opcoes {
+    position: relative;
+    z-index: 3;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: clamp(12px, 4vw, 35px);
+}
+
+
+/* ========================================
+   10. RESPONSIVIDADE
+======================================== */
+
+@media (min-width: 768px) {
+
+    .capa {
+        padding: 20px;
+    }
+
+    .capa__papel {
+        padding: 28px 30px;
+    }
+
+}
+
+
+/* Ajustes para telas pequenas */
+
+@media (max-width: 380px) {
+
+    .capa__papel {
+        padding: 14px;
+    }
+
+    .capa__evento p {
+        font-size: 0.85rem;
+    }
+
+    .capa__instrucao {
+        font-size: 0.7rem;
+    }
+
+    .adesivo--borboleta {
+        width: 14% !important;
+    }
+
+    .adesivo--camera {
+        width: 16% !important;
+    }
+
+    .adesivo--cd {
+        width: 14% !important;
+    }
+
+    .adesivo--celular {
+        width: 13% !important;
+    }
+
+}

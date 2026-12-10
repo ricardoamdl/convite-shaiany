@@ -1,0 +1,254 @@
+
+/* ========================================
+   ANIMAÇÕES DO CONVITE
+   Projeto: Convite Shaiany - 18 anos
+======================================== */
+
+
+/* ========================================
+   1. BORBOLETA ROXA
+   Flutuação delicada
+======================================== */
+
+.adesivo--borboleta {
+    transform-origin: center;
+    animation: borboleta-flutuar 3s ease-in-out infinite;
+}
+
+@keyframes borboleta-flutuar {
+
+    0% {
+        transform: translateY(0) rotate(12deg);
+    }
+
+    50% {
+        transform: translateY(-8px) rotate(16deg);
+    }
+
+    100% {
+        transform: translateY(0) rotate(12deg);
+    }
+
+}
+
+
+/* ========================================
+   2. CD HOLOGRÁFICO
+   Rotação lenta e contínua
+======================================== */
+
+.adesivo--cd {
+    transform-origin: center;
+    animation: cd-girando 12s linear infinite;
+}
+
+@keyframes cd-girando {
+
+    from {
+        transform: rotate(12deg);
+    }
+
+    to {
+        transform: rotate(372deg);
+    }
+
+}
+
+
+/* ========================================
+   3. CÂMERA DIGITAL
+   Simulação de fotografia com flash
+======================================== */
+
+.adesivo--camera {
+    transform-origin: center;
+    animation: camera-fotografando 5s ease-in-out infinite;
+}
+
+@keyframes camera-fotografando {
+
+    0%, 85%, 100% {
+        transform: rotate(-10deg);
+        filter:
+            drop-shadow(2px 4px 3px rgba(50, 20, 50, 0.18))
+            brightness(1);
+    }
+
+    87% {
+        transform: rotate(-7deg);
+        filter:
+            drop-shadow(2px 4px 3px rgba(50, 20, 50, 0.18))
+            brightness(1.8);
+    }
+
+    89% {
+        transform: rotate(-10deg);
+        filter:
+            drop-shadow(2px 4px 3px rgba(50, 20, 50, 0.18))
+            brightness(1);
+    }
+
+    91% {
+        filter:
+            drop-shadow(2px 4px 3px rgba(50, 20, 50, 0.18))
+            brightness(1.5);
+    }
+
+}
+
+
+/* ========================================
+   4. CORAÇÕES
+   Efeito de batimento cardíaco
+======================================== */
+
+.adesivo--coracao-brilhante {
+    transform-origin: center;
+    animation: coracao-pulsando 1.8s ease-in-out infinite;
+}
+
+@keyframes coracao-pulsando {
+
+    0%, 100% {
+        transform: rotate(12deg) scale(1);
+    }
+
+    15% {
+        transform: rotate(12deg) scale(1.15);
+    }
+
+    30% {
+        transform: rotate(12deg) scale(1);
+    }
+
+    45% {
+        transform: rotate(12deg) scale(1.12);
+    }
+
+    60% {
+        transform: rotate(12deg) scale(1);
+    }
+
+}
+
+
+.adesivo--coracao-texturizado {
+    transform-origin: center;
+    animation: coracao-pulsando-textura 1.8s ease-in-out infinite;
+    animation-delay: 0.4s;
+}
+
+@keyframes coracao-pulsando-textura {
+
+    0%, 100% {
+        transform: rotate(-12deg) scale(1);
+    }
+
+    15% {
+        transform: rotate(-12deg) scale(1.15);
+    }
+
+    30% {
+        transform: rotate(-12deg) scale(1);
+    }
+
+    45% {
+        transform: rotate(-12deg) scale(1.12);
+    }
+
+    60% {
+        transform: rotate(-12deg) scale(1);
+    }
+
+}
+
+
+/* ========================================
+   5. ESTRELAS
+   Efeito de brilho cintilante
+======================================== */
+
+.adesivo--estrela-prata {
+    transform-origin: center;
+    animation: estrela-cintilando-prata 2s ease-in-out infinite;
+    animation-delay: 0.2s;
+}
+
+.adesivo--estrela-rosa {
+    transform-origin: center;
+    animation: estrela-cintilando-rosa 2s ease-in-out infinite;
+    animation-delay: 0.8s;
+}
+
+.adesivo--estrela-roxa {
+    transform-origin: center;
+    animation: estrela-cintilando-roxa 2s ease-in-out infinite;
+    animation-delay: 1.3s;
+}
+
+
+@keyframes estrela-cintilando-prata {
+
+    0%, 100% {
+        transform: scale(1) rotate(10deg);
+        filter: brightness(1);
+    }
+
+    50% {
+        transform: scale(1.2) rotate(18deg);
+        filter: brightness(1.8);
+    }
+
+}
+
+
+@keyframes estrela-cintilando-rosa {
+
+    0%, 100% {
+        transform: scale(1) rotate(-12deg);
+        filter: brightness(1);
+    }
+
+    50% {
+        transform: scale(1.2) rotate(-20deg);
+        filter: brightness(1.8);
+    }
+
+}
+
+
+@keyframes estrela-cintilando-roxa {
+
+    0%, 100% {
+        transform: scale(1) rotate(8deg);
+        filter: brightness(1);
+    }
+
+    50% {
+        transform: scale(1.2) rotate(16deg);
+        filter: brightness(1.8);
+    }
+
+}
+
+
+
+/* ========================================
+   9. ACESSIBILIDADE
+   Respeita preferência por menos movimento
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .adesivo--borboleta,
+    .adesivo--cd,
+    .adesivo--camera,
+    .adesivo--coracao-brilhante,
+    .adesivo--coracao-texturizado,
+    .adesivo--estrela-prata,
+    .adesivo--estrela-rosa,
+    .adesivo--estrela-roxa {
+        animation: none;
+    }
+
+}

@@ -1,12 +1,16 @@
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="theme-color" content="#F50087">
-    <meta name="description" content="Você está convidado para os meus 18 anos. De volta aos anos 2000!">
+    <meta
+        name="description"
+        content="Você está convidado para os meus 18 anos. De volta aos anos 2000!"
+    >
 
     <title>Shaiany | 18 anos</title>
 
@@ -26,13 +30,456 @@
 
 <body>
 
-    <!-- Conteúdo do convite será desenvolvido nos próximos módulos -->
+    <main>
 
-    <!-- JavaScript -->
+        <!-- =================================
+             CAPA / TELA INICIAL
+        ================================== -->
+
+        <section class="capa" id="capa">
+
+            <div class="capa__papel">
+
+                <!-- Frase de abertura -->
+                <header class="capa__cabecalho">
+                    <p>
+                        Você está convidado para os meus
+                        18 anos, de volta aos anos 2000!
+                    </p>
+                </header>
+
+
+                <!-- Nome da aniversariante -->
+                <div class="capa__nome">
+
+                    <h1 aria-label="Shaiany">
+
+                        <span class="letra-recorte letra-1" aria-hidden="true">S</span>
+                        <span class="letra-recorte letra-2" aria-hidden="true">H</span>
+                        <span class="letra-recorte letra-3" aria-hidden="true">A</span>
+                        <span class="letra-recorte letra-4" aria-hidden="true">I</span>
+                        <span class="letra-recorte letra-5" aria-hidden="true">A</span>
+                        <span class="letra-recorte letra-6" aria-hidden="true">N</span>
+                        <span class="letra-recorte letra-7" aria-hidden="true">Y</span>
+
+                    </h1>
+
+                </div>
+
+
+                <!-- Fotografia da aniversariante -->
+                <figure class="capa__foto">
+
+                    <img
+                        src="assets/imagens/foto-shaiany.png"
+                        alt="Fotografia de Shaiany quando criança"
+                    >
+
+                </figure>
+
+
+                <!-- Data e horário -->
+                <div class="capa__evento">
+
+                    <p class="capa__data">
+                        11 de fevereiro de 2027
+                    </p>
+
+                    <p class="capa__horario">
+                        Às 18h
+                    </p>
+
+                </div>
+
+
+                <!-- Orientação para os botões -->
+                <p class="capa__instrucao">
+                    CLIQUE NOS ÍCONES PARA INTERAGIR
+                </p>
+
+
+                <!-- Botões principais -->
+                <nav class="menu__opcoes" aria-label="Opções do convite">
+
+                    <!-- Traje da festa -->
+                    <button
+                        type="button"
+                        class="menu__botao"
+                        data-secao="dresscode"
+                        aria-label="Ver traje da festa"
+                    >
+
+                        <span class="menu__circulo">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M16 3l4 3-2 4-2-1v12H8V9L6 10 4 6l4-3 2 2h4l2-2z"/>
+                            </svg>
+
+                        </span>
+
+                        <span class="menu__legenda">
+                            Traje da festa
+                        </span>
+
+                    </button>
+
+
+                    <!-- Endereço -->
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=R.%20S%C3%A3o%20Jorge%2C%20738%20-%20Nossa%20Sra.%20da%20Apresenta%C3%A7%C3%A3o%2C%20Natal%2C%20RN"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="menu__botao"
+                        aria-label="Abrir localização no Google Maps"
+                    >
+
+                        <span class="menu__circulo">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/>
+                                <circle cx="12" cy="10" r="2.5"/>
+                            </svg>
+
+                        </span>
+
+                        <span class="menu__legenda">
+                            Endereço
+                        </span>
+
+                    </a>
+
+
+                    <!-- Sugestão de presente -->
+                    <button
+                        type="button"
+                        class="menu__botao"
+                        data-secao="presentes"
+                        aria-label="Ver sugestões de presente"
+                    >
+
+                        <span class="menu__circulo">
+
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M3 10h18v11H3zM2 6h20v4H2zM12 6v15M12 6H8a2 2 0 1 1 2-2c0 1 2 2 2 2zm0 0h4a2 2 0 1 0-2-2c0 1-2 2-2 2z"/>
+                            </svg>
+
+                        </span>
+
+                        <span class="menu__legenda">
+                            Sugestão de presente
+                        </span>
+
+                    </button>
+
+                </nav>
+
+
+                <!-- Elementos decorativos Y2K -->
+                <div class="capa__decoracoes" aria-hidden="true">
+
+                    <img
+                        src="assets/decorations/borboleta-roxa.png"
+                        class="adesivo adesivo--borboleta"
+                        alt=""
+                    >
+
+                    <img
+                        src="assets/decorations/camera-digital-rosa.png"
+                        class="adesivo adesivo--camera"
+                        alt=""
+                    >
+
+                    <img
+                        src="assets/decorations/cd-holografico.png"
+                        class="adesivo adesivo--cd"
+                        alt=""
+                    >
+
+                    <img
+                        src="assets/decorations/celular-flip-rosa.png"
+                        class="adesivo adesivo--celular"
+                        alt=""
+                    >
+
+                    <img
+                        src="assets/decorations/coracao-rosa-brilhante.png"
+                        class="adesivo adesivo--coracao-brilhante"
+                        alt=""
+                    >
+
+                    <img
+                        src="assets/decorations/coracao-rosa-texturizado.png"
+                        class="adesivo adesivo--coracao-texturizado"
+                        alt=""
+                    >
+
+                    <img
+                        src="assets/decorations/estrela-prata.png"
+                        class="adesivo adesivo--estrela-prata"
+                        alt=""
+                    >
+
+                    <img
+                        src="assets/decorations/estrela-rosa.png"
+                        class="adesivo adesivo--estrela-rosa"
+                        alt=""
+                    >
+
+                    <img
+                        src="assets/decorations/estrela-roxa.png"
+                        class="adesivo adesivo--estrela-roxa"
+                        alt=""
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             SEÇÃO TRAJE DA FESTA
+        ================================== -->
+
+        <section
+            class="dresscode"
+            id="dresscode"
+            aria-labelledby="dresscode-titulo"
+            hidden
+        >
+
+            <!-- Cabeçalho da seção -->
+            <header class="dresscode__cabecalho">
+
+                <button
+                    type="button"
+                    class="dresscode__voltar"
+                    id="btn-voltar-convite"
+                >
+                    ← Voltar ao convite
+                </button>
+
+                <h2 id="dresscode-titulo">
+                    Se puder, venha com um look ou fantasia inspirada nos anos 2000.
+                </h2>
+
+            </header>
+
+
+            <!-- Galeria de inspirações -->
+            <div class="dresscode__galeria">
+
+                <!-- Exemplo 1 -->
+                <figure class="dresscode__item dresscode__item--1">
+
+                    <img
+                        src="assets/dresscode/01-dupla-looks-y2k.png"
+                        alt="Duas inspirações de looks femininos dos anos 2000"
+                    >
+
+                    <figcaption>Exemplo 1</figcaption>
+
+                </figure>
+
+
+                <!-- Exemplo 2 -->
+                <figure class="dresscode__item dresscode__item--2">
+
+                    <img
+                        src="assets/dresscode/02-grupo-looks-femininos-y2k.png"
+                        alt="Grupo de mulheres com roupas inspiradas nos anos 2000"
+                    >
+
+                    <figcaption>Exemplo 2</figcaption>
+
+                </figure>
+
+
+                <!-- Exemplo 3 -->
+                <figure class="dresscode__item dresscode__item--3">
+
+                    <img
+                        src="assets/dresscode/03-look-jaqueta-jeans.png"
+                        alt="Inspiração masculina com jaqueta jeans"
+                    >
+
+                    <figcaption>Exemplo 3</figcaption>
+
+                </figure>
+
+
+                <!-- Exemplo 4 -->
+                <figure class="dresscode__item dresscode__item--4">
+
+                    <img
+                        src="assets/dresscode/04-grupo-looks-rosa.png"
+                        alt="Grupo com looks rosa inspirados nos anos 2000"
+                    >
+
+                    <figcaption>Exemplo 4</figcaption>
+
+                </figure>
+
+
+                <!-- Exemplo 5 -->
+                <figure class="dresscode__item dresscode__item--5">
+
+                    <img
+                        src="assets/dresscode/05-trio-looks-pop-y2k.png"
+                        alt="Trio com looks pop inspirados nos anos 2000"
+                    >
+
+                    <figcaption>Exemplo 5</figcaption>
+
+                </figure>
+
+
+                <!-- Exemplo 6 -->
+                <figure class="dresscode__item dresscode__item--6">
+
+                    <img
+                        src="assets/dresscode/06-grupo-masculino-y2k.png"
+                        alt="Grupo masculino com roupas inspiradas nos anos 2000"
+                    >
+
+                    <figcaption>Exemplo 6</figcaption>
+
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             SEÇÃO SUGESTÃO DE PRESENTES
+        ================================== -->
+
+        <section
+            class="gifts"
+            id="presentes"
+            aria-labelledby="gifts-titulo"
+            hidden
+        >
+
+            <header class="gifts__cabecalho">
+
+                <button
+                    type="button"
+                    class="gifts__voltar"
+                    id="btn-voltar-presentes"
+                >
+                    ← Voltar ao convite
+                </button>
+
+                <p class="gifts__mensagem">
+                    Sua presença é o meu maior presente,
+                    mas se quiser me presentear,
+                    aqui vão algumas dicas!
+                </p>
+
+                <h2 class="gifts__titulo" id="gifts-titulo">
+                    Sugestões de presente
+                </h2>
+
+            </header>
+
+
+            <div class="gifts__lista">
+
+                <!-- Blusa -->
+                <article class="gifts__card">
+
+                    <span class="gifts__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M16 3l4 3-2 4-2-1v12H8V9L6 10 4 6l4-3 2 2h4l2-2z"/>
+                        </svg>
+                    </span>
+
+                    <h3 class="gifts__nome">Blusa</h3>
+                    <p class="gifts__tamanho">P</p>
+
+                </article>
+
+
+                <!-- Calça / Short -->
+                <article class="gifts__card">
+
+                    <span class="gifts__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M6 3h12l1 18h-5l-2-9-2 9H5L6 3z"/>
+                        </svg>
+                    </span>
+
+                    <h3 class="gifts__nome">Calça / Short</h3>
+                    <p class="gifts__tamanho">M</p>
+
+                </article>
+
+
+                <!-- Roupas -->
+                <article class="gifts__card">
+
+                    <span class="gifts__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M8 3l4 2 4-2 5 4-3 4-2-1v11H8V10l-2 1-3-4 5-4z"/>
+                        </svg>
+                    </span>
+
+                    <h3 class="gifts__nome">Roupas</h3>
+                    <p class="gifts__tamanho">36/38</p>
+
+                </article>
+
+
+                <!-- Sandália -->
+                <article class="gifts__card">
+
+                    <span class="gifts__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M8 3c-2 4-4 8-4 12 0 3 2 6 6 6 5 0 10-3 10-7 0-3-3-7-6-11"/>
+                            <path d="M7 10l6 5 4-5"/>
+                        </svg>
+                    </span>
+
+                    <h3 class="gifts__nome">Sandália</h3>
+                    <p class="gifts__tamanho">37</p>
+
+                </article>
+
+
+                <!-- Tênis -->
+                <article class="gifts__card">
+
+                    <span class="gifts__icone" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 15c3 0 5-2 6-5l3 3c2 2 4 2 6 2h3v5H3v-5z"/>
+                            <path d="M9 10l3 3M12 11l3 3M5 18h14"/>
+                        </svg>
+                    </span>
+
+                    <h3 class="gifts__nome">Tênis</h3>
+                    <p class="gifts__tamanho">38</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
     <script src="js/animations.js" defer></script>
     <script src="js/navigation.js" defer></script>
     <script src="js/interactions.js" defer></script>
     <script src="js/main.js" defer></script>
 
 </body>
+
 </html>

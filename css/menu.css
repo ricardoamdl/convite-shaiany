@@ -1,0 +1,229 @@
+
+/* ========================================
+   MENU PRINCIPAL
+   Projeto: Convite Shaiany - 18 anos
+======================================== */
+
+
+/* ========================================
+   1. ESTRUTURA DO MENU
+======================================== */
+
+.menu {
+    position: fixed;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: min(calc(100vw - 24px), 520px);
+    height: min(850px, calc(100dvh - 40px));
+
+    min-height: 0;
+
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    overflow: hidden;
+
+    background-color: var(--rosa-bebe);
+    background-image: url("../assets/imagens/textura-papel.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 5px solid var(--branco);
+    border-radius: 8px;
+
+    box-shadow:
+        0 8px 25px rgba(80, 20, 60, 0.18),
+        0 0 0 2px rgba(245, 0, 135, 0.25);
+
+    visibility: hidden;
+    opacity: 0;
+
+    pointer-events: none;
+}
+
+
+/* ========================================
+   2. CONTEÚDO INTERNO
+======================================== */
+
+.menu__conteudo {
+    width: 100%;
+    max-width: 480px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* ========================================
+   3. CABEÇALHO
+======================================== */
+
+.menu__cabecalho {
+    width: 100%;
+    text-align: center;
+
+    margin-bottom: 55px;
+}
+
+.menu__cabecalho h2 {
+    color: var(--rosa-pink);
+    font-family: 'Fredoka', sans-serif;
+
+    font-size: clamp(2rem, 7vw, 3.2rem);
+
+    margin-bottom: 18px;
+}
+
+.menu__cabecalho p {
+    color: var(--roxo);
+    font-family: 'Fredoka', sans-serif;
+
+    font-size: clamp(0.8rem, 3vw, 1rem);
+}
+
+
+/* ========================================
+   4. OPÇÕES DO MENU
+======================================== */
+
+.menu__opcoes {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: clamp(12px, 4vw, 35px);
+}
+
+
+/* ========================================
+   5. BOTÕES CIRCULARES
+======================================== */
+
+.menu__botao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+
+    flex: 1;
+    max-width: 120px;
+}
+
+
+/* Círculo rosa pink */
+
+.menu__circulo {
+    width: clamp(55px, 13vw, 75px);
+    aspect-ratio: 1 / 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--rosa-pink);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 4px 10px rgba(80, 20, 60, 0.18),
+        0 0 0 2px rgba(255, 255, 255, 0.7);
+
+    transition:
+        transform var(--transicao-padrao),
+        box-shadow var(--transicao-padrao);
+}
+
+
+/* Ícones rosa-bebê */
+
+.menu__circulo svg {
+    width: 42%;
+    height: 42%;
+
+    fill: none;
+    stroke: var(--rosa-bebe);
+
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+
+/* Legendas */
+
+.menu__legenda {
+    color: var(--roxo);
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: clamp(0.65rem, 2.5vw, 0.85rem);
+
+    text-align: center;
+    line-height: 1.4;
+}
+
+
+/* ========================================
+   6. INTERAÇÃO DOS BOTÕES
+======================================== */
+
+.menu__botao:hover .menu__circulo {
+    transform: translateY(-6px) scale(1.06);
+
+    box-shadow:
+        0 9px 18px rgba(80, 20, 60, 0.25),
+        0 0 0 4px rgba(255, 255, 255, 0.9);
+}
+
+.menu__botao:focus-visible {
+    outline: 3px dashed var(--roxo);
+    outline-offset: 6px;
+    border-radius: 12px;
+}
+
+
+/* ========================================
+   7. RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 380px) {
+
+    .menu {
+        padding: 14px;
+    }
+
+    .menu__opcoes {
+        gap: 8px;
+    }
+
+    .menu__botao {
+        gap: 10px;
+    }
+
+    .menu__legenda {
+        font-size: 0.68rem;
+        line-height: 1.4;
+    }
+
+}
