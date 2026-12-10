@@ -12,11 +12,9 @@
 .capa {
     min-height: 100vh;
     min-height: 100dvh;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     padding: 12px;
 }
 
@@ -34,7 +32,6 @@
 
     aspect-ratio: 3 / 5;
     padding: 20px;
-
     overflow: hidden;
 
     display: flex;
@@ -63,23 +60,46 @@
 .capa__cabecalho {
     position: relative;
     z-index: 2;
-
     width: 100%;
     text-align: center;
-
     margin-bottom: 12px;
+}
+
+.capa__frase {
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Baloo 2', sans-serif;
+    font-size: clamp(0.78rem, 3.2vw, 1.25rem);
+    font-weight: 800;
+
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    text-align: center;
+}
+
+.capa__linha {
+    display: block;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.capa__linha span {
+    display: inline-block;
+    color: #8737B8;
+
+    -webkit-text-stroke: 1.5px #FFFFFF;
+    paint-order: stroke fill;
 }
 
 
 /* ========================================
    4. NOME SHAIANY
-   COLAGEM DE REVISTA FÍSICA
 ======================================== */
 
 .capa__nome {
     position: relative;
     z-index: 2;
-
     width: 100%;
     margin-bottom: 12px;
 }
@@ -139,7 +159,6 @@
     color: var(--branco);
     font-family: Georgia, serif;
     transform: rotate(-8deg);
-
     clip-path: polygon(3% 2%, 96% 0, 100% 95%, 5% 100%);
 }
 
@@ -148,7 +167,6 @@
     color: var(--roxo);
     font-family: "Times New Roman", serif;
     transform: rotate(5deg);
-
     clip-path: polygon(0 4%, 94% 0, 100% 97%, 4% 100%);
 }
 
@@ -157,7 +175,6 @@
     color: var(--branco);
     font-family: Georgia, serif;
     transform: rotate(-4deg);
-
     clip-path: polygon(4% 0, 100% 3%, 96% 100%, 0 96%);
 }
 
@@ -166,7 +183,6 @@
     color: var(--rosa-pink);
     font-family: "Trebuchet MS", sans-serif;
     transform: rotate(7deg);
-
     clip-path: polygon(0 2%, 97% 5%, 100% 100%, 3% 95%);
 }
 
@@ -175,7 +191,6 @@
     color: var(--rosa-pink);
     font-family: "Times New Roman", serif;
     transform: rotate(-6deg);
-
     clip-path: polygon(2% 0, 100% 4%, 97% 96%, 0 100%);
 }
 
@@ -184,7 +199,6 @@
     color: var(--branco);
     font-family: Georgia, serif;
     transform: rotate(4deg);
-
     clip-path: polygon(0 5%, 95% 0, 100% 98%, 4% 100%);
 }
 
@@ -193,7 +207,6 @@
     color: var(--rosa-bebe);
     font-family: "Trebuchet MS", sans-serif;
     transform: rotate(-5deg);
-
     clip-path: polygon(5% 0, 100% 3%, 96% 100%, 0 95%);
 }
 
@@ -222,9 +235,7 @@
 .capa__foto img {
     width: auto;
     height: 100%;
-
     max-width: 100%;
-
     object-fit: contain;
 }
 
@@ -239,26 +250,93 @@
 
     width: 100%;
 
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1fr);
+
+    align-items: center;
+    justify-items: center;
+
+    gap: 8px;
+    margin-top: 12px;
+
+    text-align: center;
+}
+
+.capa__evento-coluna {
+    position: relative;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 
-    gap: 5px;
+    gap: 3px;
+    width: 100%;
+}
 
-    margin-top: 8px;
+/* Bloco do horário */
 
-    text-align: center;
+.capa__evento-coluna:first-child {
+    width: 74%;
+    min-height: 52px;
+    padding: 4px 2px;
+
+    justify-self: end;
+    transform: translateX(clamp(18px, 9vw, 46px));
+
+    border-top: 2px solid rgba(135, 55, 184, 0.65);
+    border-bottom: 2px solid rgba(135, 55, 184, 0.65);
+}
+
+/* Bloco do mês */
+
+.capa__evento-coluna:last-child {
+    width: 74%;
+    min-height: 52px;
+    padding: 4px 2px;
+
+    justify-self: start;
+    transform: translateX(clamp(-46px, -9vw, -18px));
+
+    border-top: 2px solid rgba(135, 55, 184, 0.65);
+    border-bottom: 2px solid rgba(135, 55, 184, 0.65);
+}
+
+/* Dia central */
+
+.capa__evento-coluna:nth-child(2) {
+    transform: none;
 }
 
 .capa__evento p {
     margin: 0;
     padding: 0;
-
     width: 100%;
 
     text-align: center;
-    white-space: nowrap;
+    line-height: 1.1;
+}
+
+.capa__evento-label {
+    font-size: clamp(0.55rem, 1.7vw, 0.68rem);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.capa__evento-destaque {
+    font-size: clamp(0.95rem, 3.2vw, 1.3rem);
+    font-weight: 700;
+}
+
+.capa__evento-dia {
+    font-size: clamp(0.52rem, 1.6vw, 0.65rem);
+    font-weight: 600;
+}
+
+.capa__evento-mes {
+    font-size: clamp(0.58rem, 1.8vw, 0.75rem);
+    font-weight: 700;
+    text-transform: uppercase;
 }
 
 
@@ -271,12 +349,10 @@
     z-index: 3;
 
     width: 100%;
-
     margin-top: 8px;
     margin-bottom: 12px;
 
     font-size: clamp(0.65rem, 2.5vw, 0.8rem);
-
     text-align: center;
 }
 
@@ -288,15 +364,12 @@
 .capa__decoracoes {
     position: absolute;
     inset: 0;
-
-    z-index: 1;
-
+    z-index: 4;
     pointer-events: none;
 }
 
 .capa__decoracoes img {
     position: absolute;
-
     display: block;
 
     width: auto;
@@ -312,10 +385,8 @@
 
 .adesivo--borboleta {
     width: 17% !important;
-
     top: 20%;
     right: 5%;
-
     transform: rotate(12deg);
 }
 
@@ -324,10 +395,8 @@
 
 .adesivo--camera {
     width: 18% !important;
-
     left: 1%;
     bottom: 30%;
-
     transform: rotate(-10deg);
 }
 
@@ -336,10 +405,8 @@
 
 .adesivo--cd {
     width: 16% !important;
-
     right: 2%;
     bottom: 30%;
-
     transform: rotate(12deg);
 }
 
@@ -348,10 +415,8 @@
 
 .adesivo--celular {
     width: 16% !important;
-
     top: 30%;
     left: 3%;
-
     transform: rotate(-12deg);
 }
 
@@ -360,10 +425,8 @@
 
 .adesivo--coracao-brilhante {
     width: 10% !important;
-
     top: 43%;
     right: 5%;
-
     transform: rotate(12deg);
 }
 
@@ -372,10 +435,8 @@
 
 .adesivo--coracao-texturizado {
     width: 9% !important;
-
     left: 26%;
     top: 39%;
-
     transform: rotate(-12deg);
 }
 
@@ -384,10 +445,8 @@
 
 .adesivo--estrela-prata {
     width: 7% !important;
-
     top: 25%;
     right: 25%;
-
     transform: rotate(10deg);
 }
 
@@ -396,10 +455,8 @@
 
 .adesivo--estrela-rosa {
     width: 8% !important;
-
     right: 23%;
     top: 46%;
-
     transform: rotate(-12deg);
 }
 
@@ -408,10 +465,8 @@
 
 .adesivo--estrela-roxa {
     width: 7% !important;
-
     left: 25%;
     top: 55%;
-
     transform: rotate(8deg);
 }
 
@@ -435,7 +490,47 @@
 
 
 /* ========================================
-   10. RESPONSIVIDADE
+   10. CONFIRMAÇÃO DE PRESENÇA
+======================================== */
+
+.capa__confirmacao {
+    position: relative;
+    z-index: 3;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: 14px;
+    padding: 9px 22px;
+
+    border: 2px solid var(--branco);
+    border-radius: 30px;
+
+    background-color: var(--rosa-pink);
+    color: var(--branco);
+
+    font-size: clamp(0.75rem, 2.8vw, 0.9rem);
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+
+    box-shadow: 0 3px 8px rgba(80, 20, 60, 0.18);
+    cursor: pointer;
+}
+
+.capa__confirmacao:hover {
+    background-color: var(--roxo);
+    transform: translateY(-2px);
+}
+
+.capa__confirmacao:active {
+    transform: scale(0.97);
+}
+
+
+/* ========================================
+   11. TABLETS
 ======================================== */
 
 @media (min-width: 768px) {
@@ -451,7 +546,226 @@
 }
 
 
-/* Ajustes para telas pequenas */
+/* ========================================
+   12. AJUSTES PARA CELULARES
+======================================== */
+
+@media (max-width: 600px) {
+
+    .capa {
+        padding: 8px;
+    }
+
+    .capa__papel {
+        width: min(100%, 520px);
+        height: min(850px, calc(100dvh - 16px));
+        padding: 18px 16px;
+    }
+
+
+    /* Frase */
+
+    .capa__cabecalho {
+        margin-bottom: 10px;
+    }
+
+    .capa__frase {
+        font-size: clamp(0.85rem, 3.6vw, 1.05rem);
+        letter-spacing: -0.025em;
+    }
+
+    .capa__linha {
+        white-space: normal;
+    }
+
+    .capa__linha span {
+        -webkit-text-stroke: 1.3px #FFFFFF;
+    }
+
+
+    /* Nome */
+
+    .capa__nome {
+        margin-bottom: 8px;
+    }
+
+    .capa__nome h1 {
+        font-size: clamp(1.8rem, 7.5vw, 2.5rem);
+        gap: clamp(2px, 0.8vw, 5px);
+    }
+
+
+    /* Fotografia */
+
+    .capa__foto {
+        height: 38%;
+        max-height: 38%;
+        margin-top: 12px;
+    }
+
+
+    /* Data e horário */
+
+    .capa__evento {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, 1fr);
+        gap: 3px;
+        margin-top: 10px;
+    }
+
+    .capa__evento-coluna:first-child {
+        width: 82%;
+        min-height: 48px;
+        padding: 4px 1px;
+        transform: translateX(12px);
+    }
+
+    .capa__evento-coluna:last-child {
+        width: 82%;
+        min-height: 48px;
+        padding: 4px 1px;
+        transform: translateX(-12px);
+    }
+
+    .capa__evento-label {
+        font-size: clamp(0.48rem, 1.7vw, 0.62rem);
+    }
+
+    .capa__evento-destaque {
+        font-size: clamp(0.8rem, 3vw, 1rem);
+    }
+
+    .capa__evento-dia {
+        font-size: clamp(0.46rem, 1.5vw, 0.58rem);
+    }
+
+    .capa__evento-mes {
+        font-size: clamp(0.48rem, 1.7vw, 0.62rem);
+    }
+
+
+    /* Instrução */
+
+    .capa__instrucao {
+        margin-top: 7px;
+        margin-bottom: 10px;
+        font-size: clamp(0.58rem, 2.5vw, 0.72rem);
+    }
+
+
+    /* Celular flip: canto superior esquerdo */
+
+    .adesivo--celular {
+        width: 11% !important;
+        top: 18%;
+        left: 14%;
+        right: auto;
+        bottom: auto;
+    }
+
+
+    /* Borboleta: lateral direita, um pouco abaixo */
+
+    .adesivo--borboleta {
+        width: 12% !important;
+        top: 27%;
+        right: 10%;
+        left: auto;
+        bottom: auto;
+    }
+
+
+    /* Estrela prata */
+
+    .adesivo--estrela-prata {
+        width: 5.5% !important;
+        top: 34%;
+        right: 13%;
+        left: auto;
+        bottom: auto;
+    }
+
+
+    /* Estrela roxa */
+
+    .adesivo--estrela-roxa {
+        width: 6% !important;
+        top: 49%;
+        left: 12%;
+        right: auto;
+        bottom: auto;
+    }
+
+
+    /* Câmera: lateral esquerda, altura intermediária */
+
+    .adesivo--camera {
+        width: 11% !important;
+        top: 38%;
+        left: 5%;
+        right: auto;
+        bottom: auto;
+    }
+
+
+    /* CD: lateral direita, na mesma altura da câmera */
+
+    .adesivo--cd {
+        width: 10% !important;
+        top: 38%;
+        right: 5%;
+        left: auto;
+        bottom: auto;
+    }
+
+
+    /* Coração brilhante */
+
+    .adesivo--coracao-brilhante {
+        width: 9% !important;
+        top: 43%;
+        right: 5%;
+    }
+
+
+    /* Coração texturizado */
+
+    .adesivo--coracao-texturizado {
+        width: 8% !important;
+        left: 26%;
+        top: 39%;
+    }
+
+
+    /* Estrela rosa */
+
+    .adesivo--estrela-rosa {
+        width: 7% !important;
+        right: 23%;
+        top: 46%;
+    }
+
+
+    /* Menu */
+
+    .menu__opcoes {
+        gap: clamp(10px, 3.5vw, 22px);
+    }
+
+
+    /* Confirmação */
+
+    .capa__confirmacao {
+        margin-top: 12px;
+        padding: 8px 18px;
+        font-size: 0.78rem;
+    }
+
+}
+
+
+/* ========================================
+   13. CELULARES ESTREITOS
+======================================== */
 
 @media (max-width: 380px) {
 
@@ -459,28 +773,78 @@
         padding: 14px;
     }
 
-    .capa__evento p {
-        font-size: 0.85rem;
+    .capa__frase {
+        font-size: 0.78rem;
+    }
+
+    .capa__evento {
+        gap: 4px;
+    }
+
+    .capa__evento-coluna:first-child,
+    .capa__evento-coluna:last-child {
+        min-height: 46px;
+        padding: 3px 1px;
+    }
+
+    .capa__evento-coluna:first-child {
+        transform: translateX(10px);
+    }
+
+    .capa__evento-coluna:last-child {
+        transform: translateX(-10px);
+    }
+
+    .capa__evento-label {
+        font-size: 0.48rem;
+    }
+
+    .capa__evento-destaque {
+        font-size: 0.82rem;
+    }
+
+    .capa__evento-dia {
+        font-size: 0.46rem;
+    }
+
+    .capa__evento-mes {
+        font-size: 0.48rem;
     }
 
     .capa__instrucao {
-        font-size: 0.7rem;
+        font-size: 0.65rem;
+    }
+
+    .capa__confirmacao {
+        margin-top: 10px;
+        padding: 8px 16px;
+    }
+
+
+    /* Posições específicas para celulares estreitos */
+
+    .adesivo--celular {
+        width: 10% !important;
+        top: 18%;
+        left: 14%;
     }
 
     .adesivo--borboleta {
-        width: 14% !important;
+        width: 11% !important;
+        top: 27%;
+        right: 10%;
     }
 
     .adesivo--camera {
-        width: 16% !important;
+        width: 10% !important;
+        top: 38%;
+        left: 5%;
     }
 
     .adesivo--cd {
-        width: 14% !important;
-    }
-
-    .adesivo--celular {
-        width: 13% !important;
+        width: 9% !important;
+        top: 38%;
+        right: 5%;
     }
 
 }

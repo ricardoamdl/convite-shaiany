@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -42,10 +41,30 @@
 
                 <!-- Frase de abertura -->
                 <header class="capa__cabecalho">
-                    <p>
-                        Você está convidado para os meus
-                        18 anos, de volta aos anos 2000!
+
+                    <p class="capa__frase"
+                       aria-label="Você está convidado para os meus 18 anos. De volta aos anos 2000!">
+
+                        <span class="capa__linha" aria-hidden="true">
+                            <span>V</span><span>o</span><span>c</span><span>ê</span>
+                            <span> </span><span>e</span><span>s</span><span>t</span><span>á</span>
+                            <span> </span><span>c</span><span>o</span><span>n</span><span>v</span><span>i</span><span>d</span><span>a</span><span>d</span><span>o</span>
+                            <span> </span><span>p</span><span>a</span><span>r</span><span>a</span>
+                            <span> </span><span>o</span><span>s</span>
+                            <span> </span><span>m</span><span>e</span><span>u</span><span>s</span>
+                            <span> </span><span>1</span><span>8</span><span> </span><span>a</span><span>n</span><span>o</span><span>s</span>
+                        </span>
+
+                        <span class="capa__linha" aria-hidden="true">
+                            <span>D</span><span>e</span>
+                            <span> </span><span>v</span><span>o</span><span>l</span><span>t</span><span>a</span>
+                            <span> </span><span>a</span><span>o</span><span>s</span>
+                            <span> </span><span>a</span><span>n</span><span>o</span><span>s</span>
+                            <span> </span><span>2</span><span>0</span><span>0</span><span>0</span><span>!</span>
+                        </span>
+
                     </p>
+
                 </header>
 
 
@@ -81,13 +100,31 @@
                 <!-- Data e horário -->
                 <div class="capa__evento">
 
-                    <p class="capa__data">
-                        11 de fevereiro de 2027
-                    </p>
+                    <!-- Horário -->
+                    <div class="capa__evento-coluna">
 
-                    <p class="capa__horario">
-                        Às 18h
-                    </p>
+                        <p class="capa__evento-label">ÀS</p>
+                        <p class="capa__evento-destaque">18:00</p>
+
+                    </div>
+
+
+                    <!-- Dia -->
+                    <div class="capa__evento-coluna">
+
+                        <p class="capa__evento-dia">QUINTA-FEIRA</p>
+                        <p class="capa__evento-destaque">11</p>
+                        <p class="capa__evento-dia">2027</p>
+
+                    </div>
+
+
+                    <!-- Mês -->
+                    <div class="capa__evento-coluna">
+
+                        <p class="capa__evento-mes">FEVEREIRO</p>
+
+                    </div>
 
                 </div>
 
@@ -172,6 +209,17 @@
                     </button>
 
                 </nav>
+
+
+                <!-- Confirmação de presença -->
+                <a
+                    href="https://wa.link/7csper"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="capa__confirmacao"
+                >
+                    Confirmar presença
+                </a>
 
 
                 <!-- Elementos decorativos Y2K -->
@@ -262,6 +310,7 @@
 
                 <h2 id="dresscode-titulo">
                     Se puder, venha com um look ou fantasia inspirada nos anos 2000.
+                    <span>(É opcional, não é obrigatório.)</span>
                 </h2>
 
             </header>
